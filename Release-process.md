@@ -23,7 +23,7 @@ if [ -d "$SRC_DIR" ]; then
     rm -rf $SRC_DIR
 fi
 
-git clone https://bitbucket.org/ktakashi/sagittarius-scheme.git $SRC_DIR
+git clone https://github.com/ktakashi/sagittarius-scheme.git $SRC_DIR
 cd $SRC_DIR
 ./dist.sh gen
 cd ../
