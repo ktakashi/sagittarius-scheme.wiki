@@ -1,6 +1,16 @@
-How to release:
+# How to release:
 
-The current release process is pretty much easy (may not look professional but hey!)
+## GitHub Actions
+
+The release process is semi-automated. The `Sagittarius release` action will create release artifacts.
+
+Steps:
+
+1. Tag the release with `v${CMake version}`. 
+2. Download target artifacts from the `Sagittarius release` action
+3. Attach the artifacts to the GitHub release
+
+## Manual release (legacy)
 
 Steps:
 
